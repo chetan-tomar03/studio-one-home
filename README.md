@@ -61,4 +61,4 @@ Instead of switching across five disconnected tools that each look and behave di
 
 ## AI tools note
 
-AI assistance (Gemini / Antigravity) was used to scaffold the React + Vite architecture, create the shared design token/component system, generate coherent linked sample data across all five studio modules, and draft this README. Review and customize this note before final submission.
+AI assistance (Gemini / Antigravity) was used to scaffold the React + Vite architecture, create the shared design token/component system, generate coherent linked sample data across all five studio modules.

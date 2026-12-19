@@ -33,16 +33,16 @@
 .brand-mark {
   display: inline-flex;
   align-items: center;
-  gap: var(--s2);
+  gap: 10px;
   font-family: var(--serif);
-  font-size: 21px;
+  font-size: 24px;
   font-weight: 500;
   letter-spacing: -0.01em;
 }
 
 .brand-dot {
-  width: 10px;
-  height: 10px;
+  width: 11px;
+  height: 11px;
   border-radius: 3px;
   background: var(--ink);
 }
@@ -50,14 +50,14 @@
 .nav-group {
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 4px;
 }
 
 .nav-group-title {
-  padding: 0 var(--s2) var(--s1);
-  font-size: 11px;
+  padding: 0 var(--s3) var(--s1);
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--faint);
 }
@@ -67,7 +67,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--s2);
-  padding: 8px var(--s2);
+  padding: 10px var(--s3);
   border-radius: var(--r-sm);
   text-decoration: none;
   font-size: var(--text-sm);
@@ -93,9 +93,9 @@
 }
 
 .nav-badge {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
-  padding: 1px 6px;
+  padding: 2px 8px;
   border-radius: var(--r-pill);
   background: var(--surface-muted);
   color: var(--ink-soft);
@@ -137,9 +137,9 @@
 }
 
 .role-switch button {
-  padding: 6px 8px;
+  padding: 8px 10px;
   border: none;
-  border-radius: 4px;
+  border-radius: 5px;
   background: transparent;
   color: var(--ink-soft);
   font-size: var(--text-xs);
@@ -203,7 +203,7 @@
 
 .page {
   width: 100%;
-  max-width: 1180px;
+  max-width: 1360px;
   margin: 0 auto;
   padding: var(--s5) var(--s6) var(--s7);
   display: flex;
@@ -251,7 +251,7 @@
 
 .metric-value {
   font-family: var(--serif);
-  font-size: 32px;
+  font-size: 40px;
   line-height: 1.05;
   font-variant-numeric: tabular-nums;
 }
@@ -304,7 +304,7 @@
 }
 
 .item-app-pill {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -322,8 +322,8 @@
 
 .quote-block {
   font-family: var(--serif);
-  font-size: 19px;
-  line-height: 1.4;
+  font-size: 22px;
+  line-height: 1.42;
   color: var(--ink);
   font-style: italic;
 }

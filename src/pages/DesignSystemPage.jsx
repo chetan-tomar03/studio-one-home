@@ -77,29 +77,29 @@ export default function DesignSystemPage() {
         </h2>
         <Card>
           <div className="type-row">
-            <span className="font-mono t-xs faint">Display · Newsreader</span>
+            <span className="font-mono t-xs faint">Display · 36–46px serif</span>
             <p className="t-display">Five apps, one calm home</p>
           </div>
           <div className="type-row">
-            <span className="font-mono t-xs faint">H1 · 28px serif</span>
+            <span className="font-mono t-xs faint">H1 · 32px serif</span>
             <p className="t-h1">Sunrise Foods — Call Brief</p>
           </div>
           <div className="type-row">
-            <span className="font-mono t-xs faint">H2 · 22px serif</span>
+            <span className="font-mono t-xs faint">H2 · 25px serif</span>
             <p className="t-h2">Waiting on the client</p>
           </div>
           <div className="type-row">
-            <span className="font-mono t-xs faint">H3 · 16px sans</span>
+            <span className="font-mono t-xs faint">H3 · 18px sans</span>
             <p className="t-h3">Invoice INV-2041 needs GST split</p>
           </div>
           <div className="type-row">
-            <span className="font-mono t-xs faint">Body · 14px sans</span>
+            <span className="font-mono t-xs faint">Body · 16px sans</span>
             <p className="t-body">
               Consistent typography keeps Projects, Finance, Hiring, and Sales unmistakably one product.
             </p>
           </div>
           <div className="type-row">
-            <span className="font-mono t-xs faint">Mono · 12px tabular</span>
+            <span className="font-mono t-xs faint">Mono · 14.5px tabular</span>
             <p className="font-mono t-sm">INV-2041 · ₹2,25,000 · 2026-11-20</p>
           </div>
         </Card>

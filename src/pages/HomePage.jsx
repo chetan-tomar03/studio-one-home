@@ -39,7 +39,7 @@ function AttentionCard({ item }) {
         <StatusTag status={item.status} label={item.statusLabel} />
       </div>
       <p className="ds-tr-primary">{item.title}</p>
-      <p className="t-xs muted">{item.note}</p>
+      <p className="t-sm muted">{item.note}</p>
     </Card>
   );
 }

@@ -169,7 +169,7 @@ export default function ClientCallPage({ clientId, role }) {
               {waitingUs.map((item) => (
                 <li key={item.id} className="t-sm">
                   <strong>[{item.app}]</strong> {item.title}{" "}
-                  <span className="t-xs faint">({item.due})</span>
+                  <span className="t-xs faint" style={{ whiteSpace: "nowrap" }}>({item.due})</span>
                 </li>
               ))}
             </ul>
@@ -189,7 +189,7 @@ export default function ClientCallPage({ clientId, role }) {
               {waitingClient.map((item) => (
                 <li key={item.id} className="t-sm">
                   <strong>[{item.app}]</strong> {item.title}{" "}
-                  <span className="t-xs faint">({item.due})</span>
+                  <span className="t-xs faint" style={{ whiteSpace: "nowrap" }}>({item.due})</span>
                 </li>
               ))}
             </ul>

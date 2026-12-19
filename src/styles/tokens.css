@@ -1,0 +1,103 @@
+/* ==========================================================================
+   Design Tokens — Studio One Home
+   Single source of truth for colour, typography, spacing, radius, and motion
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Neutrals */
+  --page: #f4f1e6;
+  --surface: #fbf9f3;
+  --surface-muted: #ede8da;
+  --rule: #dcd6c4;
+  --rule-strong: #c8c0a8;
+  --ink: #211f1a;
+  --ink-soft: #575247;
+  --faint: #7f7a6d;
+
+  /* Semantic / Ownership */
+  --us: #a65f16;
+  --us-bg: #f6e9d7;
+  --us-border: #e0bf95;
+
+  --client: #255c82;
+  --client-bg: #e2edf4;
+  --client-border: #b4cfe1;
+
+  --danger: #b53226;
+  --danger-bg: #f8e2df;
+  --danger-border: #e5b3ad;
+
+  --success: #2a6a4b;
+  --success-bg: #e1eee7;
+  --success-border: #b2d4c2;
+
+  --accent: #a65f16;
+
+  /* Typography */
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-display: clamp(2rem, 3vw, 2.5rem); /* 32–40px */
+  --text-h1: 1.75rem;   /* 28px */
+  --text-h2: 1.375rem;  /* 22px */
+  --text-h3: 1rem;      /* 16px */
+  --text-body: 0.875rem;/* 14px */
+  --text-sm: 0.781rem;  /* 12.5px */
+  --text-xs: 0.719rem;  /* 11.5px */
+
+  /* Spacing scale (4px base) */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+
+  /* Radii */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+
+  /* Layout */
+  --sidebar-w: 248px;
+  --topbar-h: 56px;
+  --shadow-sm: 0 1px 2px rgba(33, 31, 26, 0.05);
+  --shadow-focus: 0 0 0 2px var(--page), 0 0 0 4px var(--accent);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --page: #171614;
+  --surface: #201e1a;
+  --surface-muted: #292620;
+  --rule: #353129;
+  --rule-strong: #4a4439;
+  --ink: #f0ece2;
+  --ink-soft: #bcb6a7;
+  --faint: #948e80;
+
+  --us: #e3a25b;
+  --us-bg: #2f2418;
+  --us-border: #664928;
+
+  --client: #7db6dc;
+  --client-bg: #1a2731;
+  --client-border: #325268;
+
+  --danger: #ff8273;
+  --danger-bg: #321d1a;
+  --danger-border: #6e3731;
+
+  --success: #72c498;
+  --success-bg: #192b22;
+  --success-border: #2e5d45;
+
+  --accent: #e3a25b;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
